@@ -14,6 +14,7 @@ tags = ["Vulkan", "2D", "Graphics", "Holiday", "Christmas", "Demo", "Visuals"]
 
 {{< clip src="/media/festive_web.mp4" poster="/media/festive_poster.jpg" full="/media/festive_cut.mp4"  caption="Christmas colors + snowfall 2D renderer demo, mouse position controls the wind and pushes the snow to one side or the other. This is a screen recording, an interactive signed binary version is available for you to try.">}}
 
+[Try it](#try-it-out)
 
 
 Over the past few months we have been crafting an ideal 2D renderer using Vulkan and C++ to power it.
