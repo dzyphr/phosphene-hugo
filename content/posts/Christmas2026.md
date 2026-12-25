@@ -87,7 +87,7 @@ We added `WASD` panning and `IO` zoom controls for smooth navigation. You can al
 
 **REQUIREMENTS**
 - 64-bit Linux with glibc 2.38 or newer
-- (Ubuntu 24.04+, Linux Mint 22+, Fedora 39+, Debian 13+, Arch)
+- (Ubuntu 24.04+, Linux Mint 22+, Fedora 39+, Devuan 6+, Debian 13+, Arch)
 - GPU with Vulkan 1.3 drivers
 - On older systems it fails to start with "GLIBC_2.38 not found".
 
