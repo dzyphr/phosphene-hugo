@@ -1,0 +1,11 @@
+{{ $src := .Get "src" }}{{ $poster := .Get "poster" }}{{ $full := .Get "full" }}
+
+{{ if $full }}<a href="{{ $full }}" target="_blank" rel="noopener">{{ end }}
+<video src="{{ $src }}" {{ with $poster }}poster="{{ . }}"{{ end }}
+       autoplay muted loop playsinline preload="metadata" style="width:100%; cursor:pointer"></video>
+{{ if $full }}</a>{{ end }}
+
+{{ with .Get "caption" }}<p style="font-size:0.85rem; opacity:0.65; text-align:center; margin-top:0.4rem;">{{ . }}</p>{{ end }}
+
+{{ with $full }}<p><a href="{{ . }}" target="_blank" rel="noopener">Full-resolution video</a></p>{{ end }}
+
