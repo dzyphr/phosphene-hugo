@@ -1,0 +1,22 @@
+<video class="bg-fireworks" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+  <source src="/media/fireworks_bg_av1.mp4" type='video/mp4; codecs="av01.0.08M.08"'>
+  <source src="/media/fireworks_bg.mp4" type="video/mp4">
+</video>
+<label class="bg-dim">
+  Fireworks
+  <input type="range" min="0" max="0.6" step="0.05" id="bg-dim-slider">
+</label>
+<script>
+  (function () {
+    var v = document.querySelector('.bg-fireworks');
+    var s = document.getElementById('bg-dim-slider');
+    var saved = null;
+    try { saved = localStorage.getItem('bgOpacity'); } catch (e) {}
+    s.value = saved !== null ? saved : parseFloat(getComputedStyle(v).opacity);
+    v.style.opacity = s.value;
+    s.addEventListener('input', function () {
+      v.style.opacity = s.value;
+      try { localStorage.setItem('bgOpacity', s.value); } catch (e) {}
+    });
+  })();
+</script>

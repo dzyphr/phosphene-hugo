@@ -1,0 +1,12 @@
+{{ define "main" }}
+{{ if .Params.fireworksBackground }}{{ partial "bg-video.html" . }}{{ end }}
+    {{ if eq .Type "post" }}
+        {{- partial "post.html" . -}}
+        {{- partial "toc.html" . -}}
+    {{ end }}
+
+    {{ if eq .Type "page" }}
+        {{- partial "page.html" . -}}
+        {{- partial "toc.html" . -}}
+    {{ end }}
+{{ end }}

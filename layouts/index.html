@@ -1,13 +1,13 @@
 {{ define "main" }}
+{{ partial "bg-video.html" . }}
 <section class="home-about">
 	<div class="avatar">
         {{ if isset .Site.Params "avatarurl" }}
-	<a href="/posts/christmas2026/" title="Merry Christmas!">
+	<a href="/posts/newyears2027/" title="Happy New Year's!">
         <img class={{ .Site.Params.AvatarSize | default "size-m" }} src='{{ .Scratch.Get "avatarImgSrc" }}' alt="{{ .Site.Params.AvatarAltText|default "avatar" }}" />
 	</a>
         {{ end }}
 	</div>
-	</a>
 
     <h1>{{ .Site.Title }}</h1>
     {{ if isset .Site.Params "description" }}
