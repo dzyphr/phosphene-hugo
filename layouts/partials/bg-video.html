@@ -1,13 +1,14 @@
 <video class="bg-fireworks" autoplay muted loop playsinline preload="auto" aria-hidden="true">
-  <source src="/media/fireworks_bg_av1.mp4" type='video/mp4; codecs="av01.0.08M.08"'>
-  <source src="/media/fireworks_bg.mp4" type="video/mp4">
+  <source src="/media/fireworks_bg__pad_av1.mp4" type='video/mp4; codecs="av01.0.08M.08"'>
+  <source src="/media/fireworks_bg_pad.mp4" type="video/mp4">
 </video>
 <script>
   (function () {
     var v = document.querySelector('.bg-fireworks');
     if (!v) return;
+    var LOOP = 15.0;                       // length of the real loop, without the padding
     function check() {
-      if (v.duration && v.currentTime > v.duration - 0.2) v.currentTime = 0.05;   // restart slightly early
+      if (v.currentTime >= LOOP) v.currentTime -= LOOP;   // jump to the identical frame
       requestAnimationFrame(check);
     }
     requestAnimationFrame(check);
