@@ -138,6 +138,9 @@ CONTROLS / NAVIGATION
 |D|                       Pan / Move Right|
 |I|                       Zoom In|
 |O|                       Zoom Out|
+| N|                       2027 New Year's Fireworks only: shoots a "2027" shaped text firework|
+|right-click + hold|        2027 New Year's Fireworks only: shoots fireworks automatically at fixed rate|
+|right-click|             2027 New Year's Fireworks only: shoots fireworks every click|
 |left-click + drag|       Pan / Move with mouse|
 |scroll up|               Zoom In|
 |scroll down|             Zoom Out|
