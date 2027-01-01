@@ -1,20 +1,20 @@
 +++
-title = 'Happy New Years 2027!'
+title = 'Happy New Year 2027!'
 date = 2026-12-31T19:39:01-06:00
 draft = true
 type = "post"
-tags = ["Vulkan", "2D", "Graphics", "Holiday", "NewYear's", "Demo", "Visuals", "C++"]
+tags = ["Vulkan", "2D", "Graphics", "Holiday", "NewYear", "Demo", "Visuals", "C++"]
 fireworksBackground = true
 +++
 
 
-{{< phosphene-presents title="New Year's 2027 Vulkan Demo" >}}
+{{< phosphene-presents title="New Year 2027 Vulkan Demo" >}}
 
 # Interactive 2D Visuals
 
 ## Made from scratch in C++
 
-{{< clip src="/media/fireworks_web.mp4" poster="/media/fireworks_poster.jpg" full="/media/fireworks_cut.mp4"  caption="New Year's 2027 Fireworks 2D renderer demo, move around with WASD, zoom in and out with I and O, shoot 2027 shaped fireworks with N, shoot other fireworks with right click. This is a screen recording, an interactive signed binary version is available for you to try.">}}
+{{< clip src="/media/fireworks_web.mp4" poster="/media/fireworks_poster.jpg" full="/media/fireworks_cut.mp4"  caption="New Year 2027 Fireworks 2D renderer demo, move around with WASD, zoom in and out with I and O, shoot 2027 shaped fireworks with N, shoot other fireworks with right click. This is a screen recording, an interactive signed binary version is available for you to try.">}}
 
 [Try it](#try-it-out)
 
